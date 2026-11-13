@@ -499,3 +499,481 @@ In the next section, we will explore how websites work when their files and data
 - A JavaScript engine executes JavaScript code.
 - Local static webpages can work without a backend server.
 - Backend technologies such as Node.js allow developers to build server-side applications that process requests, work with databases, and provide dynamic data.
+## 2.2. How Does a Remote Static Web Page Work?
+
+### Requesting and Receiving Data from a Remote Computer
+
+A **remote static web page** is a web page stored on another computer called a **remote server**.
+
+When you try to open that page, your browser sends a request to the remote server asking for the web page files. The server receives the request and sends the requested files back to your browser.
+
+Once your browser receives the files, it processes them and displays (renders) the web page on your screen.
+
+The basic process is:
+
+1. The user enters a website address (URL) into the browser.
+2. The browser locates the server containing the website.
+3. The browser sends a request to the server.
+4. The server sends the requested files back.
+5. The browser processes the files and displays the web page.
+
+---
+
+### 1. Static vs. Dynamic Web Pages
+
+At the end of the day, both static and dynamic web pages are displayed as HTML in the browser. However, they differ in how their HTML content is created and delivered.
+
+#### A. Static Web Pages
+
+The word **static** refers to something fixed that does not automatically change.
+
+A static web page is an HTML document whose content has already been written and prepared before the user requests it.
+
+A static website usually contains:
+
+- **HTML:** Defines the structure and content of the page.
+- **CSS:** Controls the appearance and styling of the page.
+- **JavaScript (JS):** Adds interactivity and behavior.
+
+When a web server receives a request for a static page, it sends the existing HTML file directly to the requesting browser.
+
+**Important:** Static pages require someone to manually update the HTML or related files when the content needs to change.
+
+Example:
+
+Imagine a simple website displaying the following message:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+</head>
+<body>
+    <h1>Welcome to My Website!</h1>
+    <p>This is a static web page.</p>
+</body>
+</html>
+```
+
+Every visitor receives the same prepared HTML content unless the website owner updates the file.
+
+#### B. Dynamic Web Pages
+
+A **dynamic web page** displays content that can change depending on different conditions, such as:
+
+- User input
+- Time of day
+- User's language
+- User's location
+- User account information
+- Data stored in a database
+
+Unlike a static page, a dynamic page can have its content generated or modified when a user requests it.
+
+When the web server receives a request for a dynamic page, it may pass the request to an application server or backend application.
+
+The backend application then:
+
+1. Receives and processes the request.
+2. Executes the server-side code and business logic.
+3. Retrieves data from a database or another source if necessary.
+4. Generates or prepares the response.
+5. Sends the response back to the browser.
+
+The browser then displays the received HTML or updates the page using data received from the backend.
+
+**Example: Displaying a Website in Different Languages**
+
+Imagine a website that supports English and French.
+
+A backend developer can write logic that checks the user's language preference.
+
+- If the user selects English, the backend provides the English content.
+- If the user selects French, the backend provides the French content.
+
+The same website can therefore display different content depending on the user's preferences.
+
+**Static vs. Dynamic Comparison**
+
+| Feature | Static Web Page | Dynamic Web Page |
+|---|---|---|
+| Content | Prepared in advance | Can be generated or changed |
+| Server processing | Usually sends existing files directly | May execute backend logic |
+| Database | Not required | Often used |
+| Content changes | Usually requires manual updates | Can change based on data or conditions |
+| Example | Simple portfolio page | Facebook, Gmail |
+
+**Important:** A dynamic website does not necessarily need to generate an entirely new HTML document for every request. It can also send data, such as JSON, that JavaScript uses to update the existing page.
+
+---
+
+### 2. Requesting and Receiving Data from a Remote Computer
+
+When a web page is stored on another computer (a remote server), your browser must ask that computer for the required files.
+
+This process is called making an **HTTP request**.
+
+The server receives the request and sends a response containing the requested resource or an error message.
+
+The browser then processes the response and displays the web page when appropriate.
+
+Whether a file is stored on your own computer (local) or on another computer (remote), the browser needs the correct location or address to find it.
+
+### 3. Locating the Server Containing the Website
+
+The browser needs to identify the server computer that stores the website files.
+
+The two common ways to identify a server are:
+
+- IP address
+- Domain name
+
+#### A. IP Address (Internet Protocol Address)
+
+An **IP address** is a numerical address used to identify a device on an IP network.
+
+A website's server can be reached using its IP address.
+
+Example:
+
+```text
+63.245.215.20
+```
+
+IP addresses help computers communicate with one another over networks.
+
+**Important clarification:** An IP address is not always the address of an internet router. A server can have its own public IP address, while devices connected to the same router may share one public IP address through a process called **Network Address Translation (NAT)**. Each device can also have a separate private IP address inside the local network.
+
+Because numerical IP addresses are difficult for people to remember, domain names were introduced.
+
+#### B. Domain Name
+
+A **domain name** is a human-friendly name used to access a website.
+
+Examples:
+
+```text
+google.com
+youtube.com
+evangadi.com
+```
+
+Instead of remembering a numerical IP address, users can enter an easy-to-remember domain name into their browsers.
+
+A domain name is not technically the same thing as an IP address. It is a readable name that DNS can translate into the IP address needed to reach the server.
+
+### 4. ICANN and DNS
+
+Two important concepts related to domain names and IP addresses are ICANN and DNS.
+
+#### A. ICANN (Internet Corporation for Assigned Names and Numbers)
+
+ICANN is an organization responsible for coordinating important parts of the internet's unique identifier systems.
+
+Its responsibilities include coordinating the domain name system and the allocation of IP address resources through the global internet numbering system.
+
+It also coordinates the policies and processes used by domain name registries and registrars.
+
+#### B. DNS (Domain Name System)
+
+**DNS** is a system that translates human-readable domain names into IP addresses that computers use to communicate.
+
+For example:
+
+```text
+Domain Name: google.com
+IP Address: 142.250.190.14
+```
+
+The IP address above is only an example; the actual address returned for a domain can vary.
+
+Think of DNS as the internet's phonebook:
+
+- A person's name is like a domain name.
+- A phone number is like an IP address.
+- Looking up a person's phone number is like performing a DNS lookup.
+
+When you enter a domain name into your browser, DNS helps the browser find the server associated with that domain.
+
+**Learn more about DNS:**
+
+[Cloudflare - What Is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/)
+
+---
+
+### 5. What Happens When a User Types a Web Address into a Browser?
+
+Let's understand the complete process step by step.
+
+Imagine that you want to visit:
+
+```text
+https://www.example.com
+```
+
+The following steps explain what happens behind the scenes.
+
+#### Step 1: The User Enters a URL
+
+The user types a website address into the browser's address bar.
+
+Example:
+
+```text
+https://www.example.com
+```
+
+The browser identifies the domain name and determines how to access the requested resource.
+
+#### Step 2: The Browser Looks Up DNS
+
+The browser needs to find the IP address associated with the domain name.
+
+It checks available DNS information, which may be cached locally or obtained through a DNS resolver.
+
+The DNS system helps translate:
+
+```text
+www.example.com
+```
+
+Into an IP address.
+
+#### Step 3: The Browser Connects to the Server
+
+Once the browser has an IP address, it establishes a connection to the server.
+
+For an HTTPS website, this normally involves establishing a secure connection using TLS.
+
+#### Step 4: The Browser Sends an HTTP Request
+
+After establishing the connection, the browser sends an HTTP request asking the server for the requested resource.
+
+Example:
+
+```http
+GET / HTTP/1.1
+Host: www.example.com
+```
+
+Here:
+
+- `GET` is the HTTP method used to request a resource.
+- `/` represents the root path of the website.
+- `Host` identifies the domain being requested.
+
+#### Step 5: The Server Sends an HTTP Response
+
+The server receives and processes the request.
+
+If the requested resource is available and the request is successful, the server may respond with:
+
+```http
+HTTP/1.1 200 OK
+```
+
+**200 OK** means that the request was successful.
+
+The server then sends the requested content, such as an HTML document.
+
+Other response status codes can indicate different results:
+
+| Status Code | Meaning |
+|---|---|
+| 200 OK | Request succeeded |
+| 301 Moved Permanently | Resource has a permanent new location |
+| 404 Not Found | Requested resource was not found |
+| 500 Internal Server Error | Server encountered an error |
+
+#### Step 6: Data Is Transmitted Over the Network
+
+The response data travels across the network.
+
+Large responses may be transmitted in multiple smaller network packets. The underlying network protocols handle the transmission and reassembly of data.
+
+#### Step 7: The Browser Renders the Web Page
+
+Finally, the browser receives the response and processes the HTML, CSS, JavaScript, images, and other resources.
+
+It then renders the web page and displays it to the user.
+
+**Complete Request and Response Flow:**
+
+```text
+User
+ |
+ | 1. Enters URL
+ v
+Browser
+ |
+ | 2. DNS Lookup
+ v
+DNS Resolver
+ |
+ | 3. Returns IP Address
+ v
+Browser
+ |
+ | 4. Sends HTTP Request
+ v
+Remote Web Server
+ |
+ | 5. Sends HTTP Response
+ v
+Browser
+ |
+ | 6. Processes HTML, CSS, JS
+ v
+Web Page Displayed
+```
+
+---
+
+### 6. How to Locate a Specific Website File on the Server
+
+After locating the server that contains the website, the browser also needs to identify the specific file or resource being requested.
+
+This location is represented by the **path** in the URL.
+
+For example:
+
+```text
+https://www.example.com/courses.html
+```
+
+Here:
+
+- `https` is the protocol.
+- `www.example.com` is the domain name.
+- `/courses.html` is the path to the requested resource.
+
+#### A. What Happens When No Specific File Path Is Provided?
+
+If a user enters only the domain name:
+
+```text
+https://www.example.com
+```
+
+The server typically looks for a default document, often named:
+
+```text
+index.html
+```
+
+For example, a website might have the following directory structure:
+
+```text
+public_html/
+│
+├── index.html
+├── courses.html
+├── about.html
+├── contact.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── images/
+    └── logo.png
+```
+
+When the user visits:
+
+```text
+https://www.example.com
+```
+
+The server may return:
+
+```text
+public_html/index.html
+```
+
+The exact default file and document root depend on the web server's configuration.
+
+#### B. What Happens When a Specific File Path Is Provided?
+
+Suppose a user enters:
+
+```text
+https://www.example.com/courses.html
+```
+
+The server looks for the requested `courses.html` resource under the website's configured document root.
+
+In this example, it may correspond to:
+
+```text
+public_html/courses.html
+```
+
+The server then sends the requested file to the browser if it exists and the request is permitted.
+
+**More Examples:**
+
+| URL | Requested Resource |
+|---|---|
+| `https://www.example.com` | Default page, often `index.html` |
+| `https://www.example.com/courses.html` | `courses.html` |
+| `https://www.example.com/about.html` | `about.html` |
+| `https://www.example.com/contact.html` | `contact.html` |
+
+---
+
+### 7. Summary
+
+In this lesson, we learned how remote static web pages work and how browsers communicate with remote servers.
+
+Key concepts:
+
+- **Remote Server:** A computer that stores and provides website resources.
+- **Static Web Page:** A page whose content is prepared in advance and usually delivered directly by the web server.
+- **Dynamic Web Page:** A page whose content can be generated or changed based on user input, data, or server-side logic.
+- **IP Address:** A numerical address used to identify a device on a network.
+- **Domain Name:** A human-readable name used to access a website.
+- **ICANN:** An organization that coordinates important internet naming and numbering systems.
+- **DNS:** A system that translates domain names into IP addresses.
+- **HTTP Request:** A message sent by the browser asking the server for a resource.
+- **HTTP Response:** A message sent by the server back to the browser.
+- **200 OK:** An HTTP status code indicating a successful request.
+- **URL Path:** Identifies the specific resource requested from a website.
+
+### 8. What We Learned About the Web
+
+The basic communication process looks like this:
+
+```text
+User enters URL
+       |
+       v
+Browser performs DNS lookup
+       |
+       v
+Browser gets server IP address
+       |
+       v
+Browser connects to remote server
+       |
+       v
+Browser sends HTTP request
+       |
+       v
+Server processes the request
+       |
+       v
+Server sends HTTP response
+       |
+       v
+Browser renders the web page
+```
+
+**Connection to the Next Lesson:**
+
+Now that we understand how browsers request and receive files from remote servers, we can move on to learning about **Node.js**.
+
+Node.js allows JavaScript to run outside the browser, making it possible to build backend applications that receive requests, execute server-side logic, communicate with databases, and send responses back to clients.
