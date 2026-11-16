@@ -27,3 +27,6 @@ let second ={
 
 first.fn2()
 second.fn2()
+
+
+
