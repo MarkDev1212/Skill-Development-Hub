@@ -30,3 +30,18 @@ second.fn2()
 
 
 
+//immidatlly invocked function expretion (IIFE)
+
+
+;(function () {
+           function abe(){
+            console.log("abebe is this part")
+           }
+          
+            abe()
+   }
+   
+)();
+
+
+
