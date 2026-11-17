@@ -43,5 +43,14 @@ second.fn2()
    
 )();
 
+;(
+   function(){
+      function abe(){
+         console.log("another abe is here")
+      }
+      abe()
+   }
+)();
+
 
 
