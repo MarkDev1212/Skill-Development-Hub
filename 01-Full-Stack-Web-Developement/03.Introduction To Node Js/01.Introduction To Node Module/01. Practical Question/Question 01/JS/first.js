@@ -1,7 +1,13 @@
-(function(){
+
+ 
+(() => {
         function eat(){
-            console.log("Hana ate")
+            console.log("Hana ate");
         }
-       ate();
+       eat();
     }
 )();
+
+var abe =2;
+
+
