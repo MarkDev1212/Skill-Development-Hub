@@ -9,12 +9,19 @@ http.createServer((req,res)=>{
            console.log(req.url)
            console.log(req.method)
            res.writeHead(200,{'Content-Type':'text/html'})
-           res.write("<h1>hi there</h1> \n");
-          
+           if(req.url === "/" && req.method === "GET"){
+            res.write("<h1>hi there</h1> \n");
+            res.write("<h2>this is home page</h2> \n");
+           }
+               
 
-           if(req.url === "/login"){
+           else if(req.url === "/login" && req.method === "GET"){
             res.write(readFile)
              
+           }
+
+           else{
+            res.write("<h1>404 page not found</h1> \n");
            }
       res.end()
 
