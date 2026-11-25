@@ -19,6 +19,10 @@ http.createServer((req,res)=>{
             res.write(readFile)
              
            }
+           else if(req.url === "/about" && req.method === "GET"){
+            res.write(<h1>about page</h1>)
+             
+           }
 
            else{
             res.write("<h1>404 page not found</h1> \n");
