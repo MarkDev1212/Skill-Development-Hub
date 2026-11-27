@@ -1,0 +1,12 @@
+{
+  "name": "01.creating-a-node-file",
+  "version": "1.0.0",
+  "description": "this is the testing how to install node package using npm init",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
