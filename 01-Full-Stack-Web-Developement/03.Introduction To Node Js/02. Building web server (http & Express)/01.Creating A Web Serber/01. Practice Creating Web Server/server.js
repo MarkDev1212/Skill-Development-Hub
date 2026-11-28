@@ -20,8 +20,13 @@ http.createServer((req,res)=>{
              
            }
            else if(req.url === "/about" && req.method === "GET"){
-            res.write(<h1>about page</h1>)
+            res.write("<h1>about page</h1>")
              
+           }
+
+           else if(req.url === "/about" && req.method === "POST"){
+            res.write("<h1>about page by post method </h1>")
+              
            }
 
            else{
