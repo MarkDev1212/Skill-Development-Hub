@@ -21,6 +21,12 @@ function App() {
             <a href="#">Click Me</a>
           </ul>
         </div>
+          <hr/>
+          <hr />
+          
+        <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore eaque dolorum iste vero quia veniam, rem atque nobis magnam doloremque perferendis sed cum consequuntur dolores, quidem, quaerat corrupti voluptate voluptatibus?
+        </p>
        
       </section>
 
