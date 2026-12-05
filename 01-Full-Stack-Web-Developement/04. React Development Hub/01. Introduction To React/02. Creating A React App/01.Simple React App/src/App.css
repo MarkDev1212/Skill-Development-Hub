@@ -21,6 +21,10 @@
     display: flex;
     justify-content: space-around;
   }
+  .header{
+    color: green;
+    background-color: blanchedalmond;
+  }
 
 .hero {
   position: relative;
