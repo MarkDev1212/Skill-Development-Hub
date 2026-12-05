@@ -16,6 +16,11 @@
     outline-offset: 2px;
   }
 }
+ ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+  }
 
 .hero {
   position: relative;
