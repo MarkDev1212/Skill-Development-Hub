@@ -1,12 +1,12 @@
 
 import './App.css'
-
+import Car from "./Component/Car.jsx"
 function App() {
   
 
   return (
     <>
-      <section id="center">
+      
        
         <div>
           <h1>Get started</h1>
@@ -17,15 +17,21 @@ function App() {
             <li>Avocado</li>
             <a href="#">Click Me</a>
           </ul>
-        </div>
-          <hr/>
+
+           <hr/>
+           <br />
+           <Car/>
+           <br />
           <hr />
           
         <p>
           Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore eaque dolorum iste vero quia veniam, rem atque nobis magnam doloremque perferendis sed cum consequuntur dolores, quidem, quaerat corrupti voluptate voluptatibus?
         </p>
+         <Car/>
+        </div>
+         
        
-      </section>
+      
 
      
     </>
