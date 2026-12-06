@@ -2,7 +2,7 @@ function Header() {
   return (
   <>
   
-  <ul className="header">
+  <ul className="header h11">
     <li>Apple</li>
     <li>Mango</li>
     <li>Avocado</li>
