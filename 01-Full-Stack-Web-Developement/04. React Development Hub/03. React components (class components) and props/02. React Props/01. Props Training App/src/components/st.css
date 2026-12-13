@@ -1,0 +1,16 @@
+.card{
+    text-align: center;
+    
+     width: 80%;
+     margin: 10px auto;
+     border-radius: 10px;
+}
+.firstCard{
+    background-color: orange;
+}
+.secondCard{
+    background-color: green;
+}
+.thirdCard{
+    background-color: blue;
+}
