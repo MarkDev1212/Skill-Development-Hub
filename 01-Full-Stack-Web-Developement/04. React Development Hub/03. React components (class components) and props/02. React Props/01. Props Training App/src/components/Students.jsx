@@ -2,16 +2,17 @@
 import  { Component } from 'react'
 
 export default class Students extends Component {
-  
+     
   render() {
+      let {name,age,department,group,firstCard,color} = this.props;
     return (
      <>
-     <div className="card firstCard">
-        <h3>Student Information</h3>
-     <p>Name: Abebe</p>
-     <p>Age: 20</p>
-     <p>Department: cs</p>
-     <p>Group: 1</p>
+     <div className={`card ${firstCard} `}>
+      <h3>Student Information</h3>
+     <p>Name: {name} </p>
+     <p>Age: {age} </p>
+     <p>Department: {department} </p>
+     <p>Group:{group} </p>
      </div>
      
      </>
