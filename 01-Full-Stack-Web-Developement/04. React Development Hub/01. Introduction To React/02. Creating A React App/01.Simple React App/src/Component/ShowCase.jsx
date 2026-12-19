@@ -5,7 +5,11 @@ function ShowCase() {
   return (
     <>
     <img src={image} alt="" />
-    <div>ShowCase is this </div></>
+    <div>ShowCase is this </div>
+   <h1>The main part write Hear</h1>
+    
+    </>
+     
   )
 }
 
