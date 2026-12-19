@@ -29,8 +29,8 @@ The purpose of this repository is to keep my learning process organized, practic
 | **01** | **HTML** | ✅ Completed | Semantic HTML, Forms, Tables, HTML5, Structure |
 | **02** | **CSS** | ✅ Completed | Selectors, Box Model, Flexbox, Grid, Responsive Design, Animations |
 | **03** | **Bootstrap** | ✅ Completed | Grid, Components, Utilities, Forms, Navbar, Responsive Design |
-| **04** | **JavaScript** | 🚧 In Progress | Variables, Data Types, Operators, Loops, Functions, Arrays, Objects, OOP, DOM, Events, Async JS |
-| **05** | **React** | ⏳ Planned | Components, Props, State, Hooks, Routing, APIs, State Management |
+| **04** | **JavaScript** | ✅ Completed | Variables, Data Types, Operators, Loops, Functions, Arrays, Objects, OOP, DOM, Events, Async JS |
+| **05** | **React** | 🚧 In Progress | Components, Props, State, Hooks, Routing, APIs, State Management |
 | **06** | **Node.js** | ⏳ Planned | Modules, npm, File System, HTTP, REST APIs, Authentication |
 | **07** | **Express.js** | ⏳ Planned | Routing, Middleware, REST APIs, Authentication, Validation |
 | **08** | **Databases** | ⏳ Planned | SQL, MySQL, PostgreSQL, CRUD, Relationships, Joins, Transactions |
