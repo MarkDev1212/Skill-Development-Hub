@@ -1,3 +1,4 @@
+import  ProductCard from './ProductCard/ProductCard'
 
 import './App.css'
 
@@ -7,7 +8,8 @@ function App() {
   return (
     <>
       <h1 class='text-center text-3xl ml-[15%] font-bold underline'>Functional Component</h1>
-      <ul class="flex space-x-10 pl-10 justify-betewen text-gray-700 " >
+      <ProductCard/>
+      {/* <ul class="flex space-x-10 pl-10 justify-betewen text-gray-700 " >
         <li>apple</li>
         <li>mango</li>
         <li>banana</li>
@@ -24,7 +26,7 @@ function App() {
     </div>
   </div>
 </div>
-<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">...</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">...</div> */}
     </>
   )
 }
