@@ -1,4 +1,6 @@
 import  ProductCard from './ProductCard/ProductCard'
+import Header from './Header'
+import aura from './assets/aura.jpg'
 
 import './App.css'
 
@@ -7,6 +9,7 @@ function App() {
 
   return (
     <>
+       <Header/>
       <h1 class='text-center text-3xl ml-[15%] font-bold underline'>Functional Component</h1>
       <ProductCard/>
       {/* <ul class="flex space-x-10 pl-10 justify-betewen text-gray-700 " >
