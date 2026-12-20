@@ -42,8 +42,27 @@ class Car {
 }
 
 
- let  toyota = new Car("TOYOTA",2010);
+
+ 
+
+ class Model extends Car{
+      constructor(a,b,c){
+        super(a,b);
+        this.model = c;
+      }
+      getInfo(){
+        return `This is ${this.age()} years old ${this.model} ${this.name} Car`
+      }
+ }
+
+
+  let  toyota = new Model("TOYOTA",2010,"mark2");
+  let ford = new Model("ford",2019,"best")
 
  console.log(`Car name: ${toyota.name}`)
  console.log(`my ${toyota.name} Car is ${toyota.age()} years old`)
- 
+ console.log(toyota.getInfo())
+
+ console.log(`Car name: ${ford.name}`)
+ console.log(`my ${ford.name} Car is ${ford.age()} years old`)
+ console.log(ford.getInfo())
