@@ -66,3 +66,23 @@ class Car {
  console.log(`Car name: ${ford.name}`)
  console.log(`my ${ford.name} Car is ${ford.age()} years old`)
  console.log(ford.getInfo())
+
+ //array and  object distruction 
+
+ //manual array
+ let arr = [12,13,14,15]
+ console.log(arr)
+ console.log("array 1 is "+ arr[0] )
+ console.log("array 2 is "+ arr[1] )
+ console.log("array 3 is "+ arr[2] )
+ console.log("array 4 is "+ arr[3] )
+
+ let [a,b,c,d] = arr;
+ console.log("array 1 is "+ a )
+ console.log("array 2 is "+ b )
+ console.log("array 3 is "+ c )
+ console.log("array 4 is "+ d )
+
+
+
+
