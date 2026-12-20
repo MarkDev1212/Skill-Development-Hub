@@ -84,5 +84,22 @@ class Car {
  console.log("array 4 is "+ d )
 
 
+//object distruction 
+
+let student = {
+    id: 1,
+    department: "cs",
+}
+console.log("OUTPUT using normal object like student.id")
+console.log(`id: ${student.id}`)
+console.log(`department: ${student.department}`)
+
+let {id,department}= student;
+console.log("OUTPUT using normal object distruction")
+console.log(`id: ${id}`)
+console.log(`department: ${department}`)
+
+
+
 
 
