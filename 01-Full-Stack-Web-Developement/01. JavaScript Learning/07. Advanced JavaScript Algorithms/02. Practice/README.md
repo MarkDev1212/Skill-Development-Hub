@@ -1,1 +1,0 @@
-this is all about the algorithm question solving part. 
