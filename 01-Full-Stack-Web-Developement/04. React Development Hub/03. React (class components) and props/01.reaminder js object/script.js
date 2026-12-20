@@ -27,3 +27,23 @@ console.log(abebe.great())
 let kebede = new Student("kebede", 23, " university of Gondar")
 kebede.study()
 console.log(kebede)
+
+
+class Car {
+    constructor(name ,year){
+           this.name = name ;
+           this.year = year;
+    }
+    age(){
+      let date = new Date()
+      return date.getFullYear() - this.year
+}
+
+}
+
+
+ let  toyota = new Car("TOYOTA",2010);
+
+ console.log(`Car name: ${toyota.name}`)
+ console.log(`my ${toyota.name} Car is ${toyota.age()} years old`)
+ 
