@@ -1,0 +1,10 @@
+{
+  "name": "react-development-hub",
+  "private": true,
+  "workspaces": [
+    "01. Introduction To React/*/*",
+    "02. React (functional components)/*/*",
+    "03. React (class components) and props/*/*",
+    "04. API Integration/*"
+  ]
+}
